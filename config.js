@@ -1,0 +1,1 @@
+window.VISION_CONFIG={domain:'https://visiontelecomrs.com.br/',campaign:{enabled:true,label:'Inauguração do site + Black Friday'},contacts:{vision:{name:'Técnico Paulo',number:'5551985730473'},pda:{name:'Engenheiro Pedro',number:'5551991202031'}}};

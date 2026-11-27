@@ -1,4 +1,12 @@
-img/originais/
+.git/
+.vercel/
+.vscode/
+dist/
+node_modules/
 .npm-cache/
 .tmp-npm/
 .npm_home/
+img/originais/
+.env
+.env.*
+*.zip

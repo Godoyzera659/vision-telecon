@@ -1,0 +1,29 @@
+.service-detail { background: #0a1624; color: #f5f8ff; }
+.detail-header { border-bottom: 1px solid #314152; }
+.detail-header .wrap, .detail-footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; padding-block: 1rem; }
+.return-link, .detail-footer a { text-decoration: underline; text-underline-offset: .3em; }
+.detail-columns { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); align-items: center; gap: clamp(2rem, 7vw, 6rem); }
+.detail-hero { background: radial-gradient(ellipse at top right, #193553, #0a1624 72%); }
+.detail-hero, .detail-scope, .detail-contact { padding-block: clamp(3rem, 6vw, 6rem); }
+.detail-hero h1, .error-page h1 { max-width: 15ch; font-size: clamp(2.75rem, 5.4vw, 5rem); text-wrap: balance; }
+.detail-hero h1 + p, .detail-contact p, .error-page p { margin: 1.25rem 0; max-width: 62ch; font-size: 1.125rem; }
+.detail-area { color: #bbcee4; }
+.detail-hero .btn { margin-top: 1.5rem; }
+.detail-cover, .detail-scope figure img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 40%; border-radius: 6px; }
+.detail-scope { background: #f4f6f9; color: #142235; }
+.service-detail h2 { font-size: clamp(2rem, 3.5vw, 3rem); }
+.detail-scope dl { margin: 1.5rem 0 0; }
+.detail-scope dt { padding-top: .9rem; border-top: 1px solid #c6d0db; font-weight: 700; }
+.detail-scope dd { margin: .3rem 0 1rem; color: #435165; }
+.detail-scope figure { margin: 0; }
+.detail-scope figcaption { padding-top: .75rem; font-size: .9rem; color: #435165; }
+.detail-footer { padding: 0; border-top: 1px solid #314152; }
+.detail-footer .wrap { justify-content: flex-start; flex-wrap: wrap; font-size: .9rem; }
+.detail-footer strong { margin-right: auto; }
+.error-page { min-height: 85vh; display: grid; align-content: center; gap: .35rem; }
+.error-page .btn { justify-self: start; }
+@media (max-width: 720px) {
+  .detail-columns { grid-template-columns: 1fr; gap: 1.75rem; }
+  .detail-header .return-link { font-size: .9rem; }
+  .detail-cover, .detail-scope figure img { max-height: 420px; }
+}

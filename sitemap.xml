@@ -1,8 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://visiontelecomrs.com.br/</loc></url>
   <url>
-    <loc>https://visiontelecomrs.com.br/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://visiontelecomrs.com.br/servicos/instalacoes-eletricas.html</loc>
+    <image:image><image:loc>https://visiontelecomrs.com.br/assets/vision/quadro-laranja.webp</image:loc></image:image>
+    <image:image><image:loc>https://visiontelecomrs.com.br/assets/pda/39.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://visiontelecomrs.com.br/servicos/cabeamento-e-fibra-optica.html</loc>
+    <image:image><image:loc>https://visiontelecomrs.com.br/assets/vision/rack-final.webp</image:loc></image:image>
+    <image:image><image:loc>https://visiontelecomrs.com.br/assets/vision/fusao.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://visiontelecomrs.com.br/servicos/infraestrutura-civil.html</loc>
+    <image:image><image:loc>https://visiontelecomrs.com.br/assets/pda/36.webp</image:loc></image:image>
+    <image:image><image:loc>https://visiontelecomrs.com.br/assets/pda/35.webp</image:loc></image:image>
   </url>
 </urlset>
